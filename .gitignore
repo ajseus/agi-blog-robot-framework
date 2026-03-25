@@ -1,5 +1,9 @@
-node_modules/
 results/
+log.html
+report.html
+output.xml
 __pycache__/
 *.pyc
-.env
+node_modules/
+.vscode/
+.idea/
